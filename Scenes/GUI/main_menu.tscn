@@ -53,21 +53,32 @@ offset_bottom = 40.0
 
 [node name="Play" type="Button" parent="Button Manager" unique_id=1749363530]
 layout_mode = 0
-offset_left = 381.0
-offset_top = 217.0
-offset_right = 789.0
-offset_bottom = 308.0
+offset_left = 382.0
+offset_top = 188.0
+offset_right = 790.0
+offset_bottom = 279.0
 theme_type_variation = &"FlatButton"
 theme_override_fonts/font = ExtResource("2_sar4h")
 theme_override_font_sizes/font_size = 40
 text = "START GAME"
 
-[node name="Settings" type="Button" parent="Button Manager" unique_id=512490586]
+[node name="Gadgets" type="Button" parent="Button Manager" unique_id=674876473]
 layout_mode = 0
 offset_left = 381.0
-offset_top = 304.0
+offset_top = 259.0
 offset_right = 789.0
-offset_bottom = 395.0
+offset_bottom = 350.0
+theme_type_variation = &"FlatButton"
+theme_override_fonts/font = ExtResource("2_sar4h")
+theme_override_font_sizes/font_size = 40
+text = "GADGETS"
+
+[node name="Settings" type="Button" parent="Button Manager" unique_id=512490586]
+layout_mode = 0
+offset_left = 382.0
+offset_top = 341.0
+offset_right = 790.0
+offset_bottom = 432.0
 theme_type_variation = &"FlatButton"
 theme_override_fonts/font = ExtResource("2_sar4h")
 theme_override_font_sizes/font_size = 40
@@ -75,10 +86,10 @@ text = "SETTINGS"
 
 [node name="Exit" type="Button" parent="Button Manager" unique_id=793991352]
 layout_mode = 0
-offset_left = 384.0
-offset_top = 478.0
-offset_right = 787.0
-offset_bottom = 569.0
+offset_left = 387.0
+offset_top = 497.0
+offset_right = 790.0
+offset_bottom = 588.0
 theme_type_variation = &"FlatButton"
 theme_override_fonts/font = ExtResource("2_sar4h")
 theme_override_font_sizes/font_size = 40
@@ -87,15 +98,16 @@ text = "EXIT GAME"
 [node name="Credits" type="Button" parent="Button Manager" unique_id=1057730787]
 layout_mode = 0
 offset_left = 380.0
-offset_top = 389.0
+offset_top = 421.0
 offset_right = 788.0
-offset_bottom = 480.0
+offset_bottom = 512.0
 theme_type_variation = &"FlatButton"
 theme_override_fonts/font = ExtResource("2_sar4h")
 theme_override_font_sizes/font_size = 40
 text = "CREDITS"
 
 [connection signal="pressed" from="Button Manager/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Button Manager/Gadgets" to="." method="_on_gadgets_pressed"]
 [connection signal="pressed" from="Button Manager/Settings" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="Button Manager/Exit" to="." method="_on_exit_pressed"]
 [connection signal="pressed" from="Button Manager/Credits" to="." method="_on_credits_pressed"]

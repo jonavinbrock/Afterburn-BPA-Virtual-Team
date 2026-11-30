@@ -2,6 +2,12 @@ extends CanvasLayer
 
 func _ready() -> void:
 	hide()
+	
+	var file = FileAccess.open("res://Data/data.json", FileAccess.READ)
+	var data = JSON.parse_string(file.get_as_text())
+	file.close()
+	
+	find_child("Highscore").text = "High Score: " + str(int(data["High Score"]))
 
 # Function to set a keybind to open the pause menu
 #
@@ -21,11 +27,7 @@ func toggle_pause():
 
 
 func _on_resume_pressed() -> void:
-	toggle_pause()
-
-func _on_close_resume_pressed():
-	hide()
-	get_tree().paused = false
+	get_tree().change_scene_to_file("res://Scenes/Main/main.tscn")
 
 func _on_return_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/GUI/main_menu.tscn")

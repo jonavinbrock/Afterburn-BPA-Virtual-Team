@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://b00awrinb5juc"]
+
+[ext_resource type="Script" uid="uid://cyd64ny56mslh" path="res://death.gd" id="1_lf77f"]
+[ext_resource type="FontFile" uid="uid://btdgx4lr4y3es" path="res://Scripts/SixtyfourConvergence-Regular-VariableFont_BLED,SCAN,XELA,YELA.ttf" id="2_531me"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1014107190]
+process_mode = 3
+script = ExtResource("1_lf77f")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1138464517]
+offset_right = 427.0
+offset_bottom = 274.0
+color = Color(0.10980392, 0.007843138, 0.007843138, 1)
+
+[node name="Buttons" type="Control" parent="." unique_id=1629607435]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 31.0
+offset_right = 40.0
+offset_bottom = 71.0
+
+[node name="Resume" type="Button" parent="Buttons" unique_id=1617276362]
+layout_mode = 0
+offset_left = 155.0
+offset_top = 146.0
+offset_right = 262.0
+offset_bottom = 177.0
+theme_type_variation = &"FlatButton"
+theme_override_fonts/font = ExtResource("2_531me")
+text = "Retry"
+
+[node name="Return" type="Button" parent="Buttons" unique_id=422006227]
+layout_mode = 0
+offset_left = 156.0
+offset_top = 181.0
+offset_right = 261.0
+offset_bottom = 212.0
+theme_type_variation = &"FlatButton"
+theme_override_fonts/font = ExtResource("2_531me")
+text = "Return"
+
+[node name="Highscore" type="Label" parent="." unique_id=1276675577]
+offset_left = 52.0
+offset_top = 99.0
+offset_right = 244.0
+offset_bottom = 122.0
+theme_override_fonts/font = ExtResource("2_531me")
+text = "High Score: "
+
+[node name="Top Text" type="Label" parent="." unique_id=818901386]
+offset_left = 42.0
+offset_top = 43.0
+offset_right = 402.0
+offset_bottom = 101.0
+theme_override_colors/font_color = Color(1, 0.41960785, 0.7294118, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_constants/line_spacing = 3
+theme_override_constants/outline_size = 12
+theme_override_constants/shadow_outline_size = 14
+theme_override_fonts/font = ExtResource("2_531me")
+theme_override_font_sizes/font_size = 40
+text = "YOU DIED!"
+horizontal_alignment = 2
+
+[connection signal="pressed" from="Buttons/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="Buttons/Return" to="." method="_on_return_pressed"]

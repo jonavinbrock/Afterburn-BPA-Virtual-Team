@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://my47sy8qnv0q"]
+
+[ext_resource type="FontFile" uid="uid://btdgx4lr4y3es" path="res://Scripts/SixtyfourConvergence-Regular-VariableFont_BLED,SCAN,XELA,YELA.ttf" id="1_0028f"]
+[ext_resource type="Script" uid="uid://52iay6jbwk47" path="res://Scenes/GUI/gadgets_menu.gd" id="1_b4nri"]
+[ext_resource type="Texture2D" uid="uid://b7ru2chln5q5v" path="res://bubble_shield_power.png" id="2_b4nri"]
+
+[node name="Gadgets Menu" type="Node2D" unique_id=271371871]
+script = ExtResource("1_b4nri")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1081530459]
+offset_right = 1147.0
+offset_bottom = 646.0
+color = Color(0.1109196, 0.0067062946, 0.008779497, 1)
+
+[node name="Title" type="Label" parent="." unique_id=534926343]
+offset_left = 161.0
+offset_top = 97.0
+offset_right = 1011.0
+offset_bottom = 171.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_constants/outline_size = 12
+theme_override_constants/shadow_outline_size = 14
+theme_override_fonts/font = ExtResource("1_0028f")
+theme_override_font_sizes/font_size = 50
+text = "GADGETS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button Manager" type="Control" parent="." unique_id=1047275050]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 161.0
+offset_top = 97.0
+offset_right = 201.0
+offset_bottom = 137.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1780759125]
+texture_filter = 1
+position = Vector2(171, 248)
+scale = Vector2(4, 4)
+texture = ExtResource("2_b4nri")
+
+[node name="name" type="Label" parent="." unique_id=1473243572]
+offset_left = 257.0
+offset_top = 213.0
+offset_right = 1007.0
+offset_bottom = 287.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_constants/outline_size = 12
+theme_override_constants/shadow_outline_size = 14
+theme_override_fonts/font = ExtResource("1_0028f")
+theme_override_font_sizes/font_size = 50
+text = "- Bubble Shield"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="desc" type="Label" parent="." unique_id=924015855]
+offset_left = 250.0
+offset_top = 218.0
+offset_right = 1090.0
+offset_bottom = 422.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_constants/outline_size = 12
+theme_override_constants/shadow_outline_size = 14
+theme_override_fonts/font = ExtResource("1_0028f")
+theme_override_font_sizes/font_size = 20
+text = "A shield that blocks all incoming traffic 
+from hurting the player"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="leave" type="Button" parent="." unique_id=931125356]
+offset_left = 446.0
+offset_top = 553.0
+offset_right = 697.0
+offset_bottom = 643.0
+theme_type_variation = &"FlatButton"
+theme_override_fonts/font = ExtResource("1_0028f")
+theme_override_font_sizes/font_size = 27
+text = "Main Menu"
+
+[connection signal="pressed" from="leave" to="." method="_on_leave_pressed"]
