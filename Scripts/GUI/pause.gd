@@ -3,11 +3,6 @@ extends CanvasLayer
 func _ready() -> void:
 	hide()
 	
-	var file = FileAccess.open("res://Data/data.json", FileAccess.READ)
-	var data = JSON.parse_string(file.get_as_text())
-	file.close()
-	
-	find_child("Highscore").text = "High Score: " + str(int(data["High Score"]))
 
 # Function to set a keybind to open the pause menu
 #

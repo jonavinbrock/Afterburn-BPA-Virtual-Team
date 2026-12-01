@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://qehhbox6fdee" path="res://Scenes/Chunk/background.tscn" id="5_2a143"]
 [ext_resource type="PackedScene" uid="uid://kaxpcx22mn7c" path="res://Scenes/GUI/score.tscn" id="5_p6jpk"]
 [ext_resource type="PackedScene" uid="uid://6gouhvjgnrh1" path="res://Scenes/GUI/pause.tscn" id="6_2a143"]
+[ext_resource type="PackedScene" uid="uid://b00awrinb5juc" path="res://death.tscn" id="7_xlvfx"]
+[ext_resource type="PackedScene" uid="uid://cdctpivrp7qbd" path="res://fuel.tscn" id="8_y3v7k"]
 
 [node name="Node2D" type="Node2D" unique_id=1006425991]
 script = ExtResource("1_qw60k")
@@ -38,3 +40,14 @@ zoom = Vector2(6, 6)
 limit_enabled = false
 position_smoothing_enabled = true
 position_smoothing_speed = 3.0
+
+[node name="CanvasLayer2" parent="." unique_id=1274885919 instance=ExtResource("7_xlvfx")]
+offset = Vector2(310, 50)
+scale = Vector2(1.25, 2)
+transform = Transform2D(1.25, 0, 0, 2, 310, 50)
+
+[node name="Fuel" parent="." unique_id=373540258 instance=ExtResource("8_y3v7k")]
+offset_left = 4.0
+offset_top = 607.0
+offset_right = 313.0
+offset_bottom = 647.0
